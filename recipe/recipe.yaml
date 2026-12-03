@@ -2,7 +2,7 @@
 context:
   name: pixi-build-mojo
   crate_name: pixi_build_mojo
-  version: "0.2.9"
+  version: "0.2.10"
 
 package:
   name: ${{ name }}
@@ -11,10 +11,10 @@ package:
 source:
   url: https://github.com/prefix-dev/pixi/archive/refs/tags/${{ name }}-v${{ 
     version }}.tar.gz
-  sha256: bd1ce6085b92b5254115e3d51d3820160218e05b80787ffa0a77c13418af8e5f
+  sha256: bbc84689c9004ad0ec4705ee750aeb6b4fa05e660df1d8e0d21916a6296430f0
 
 build:
-  number: 1
+  number: 0
   script:
     env:
       # Use cmake to build aws-lc-sys, because conda's CFLAGS inject -O2 which
