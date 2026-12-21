@@ -2,7 +2,7 @@
 context:
   name: pixi-build-mojo
   crate_name: pixi_build_mojo
-  version: "0.2.10"
+  version: "0.3.0"
 
 package:
   name: ${{ name }}
@@ -11,7 +11,7 @@ package:
 source:
   url: https://github.com/prefix-dev/pixi/archive/refs/tags/${{ name }}-v${{ 
     version }}.tar.gz
-  sha256: bbc84689c9004ad0ec4705ee750aeb6b4fa05e660df1d8e0d21916a6296430f0
+  sha256: f005037f1b122b164f463455c4dda25894619353416b5ffb21cdbd7fbd4dd8a8
 
 build:
   number: 0
